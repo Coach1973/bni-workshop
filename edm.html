@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>BNI 五倍成長工作坊 EDM</title>
+<style>
+  @page { margin:0 }
+  :root{
+    --bg:#faf8f6;
+    --ink:#16161a;
+    --muted:#5e5e66;
+    --faint:#8d8d94;
+    --hair:#dcd7d0;
+    --red:#c4242a;
+    --red-deep:#9c1c22;
+    --serif:"Noto Serif CJK TC","Noto Serif TC","Songti TC",serif;
+    --sans:"Noto Sans CJK TC","Noto Sans TC","PingFang TC",sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{width:1080px;height:1350px}
+  body{
+    background:var(--bg);
+    font-family:var(--sans);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    position:relative;
+    overflow:hidden;
+  }
+  /* paper grain + hairline field */
+  body::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:
+      repeating-linear-gradient(0deg, rgba(22,22,26,.022) 0 1px, transparent 1px 3px);
+    opacity:.9;
+  }
+  .sheet{position:absolute;inset:0;display:flex;flex-direction:column}
+  .topbar{height:14px;background:var(--red)}
+
+  .pad{padding:0 72px}
+
+  /* ---- masthead ---- */
+  .masthead{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    padding-top:40px;padding-bottom:22px;
+    border-bottom:1px solid var(--ink);
+  }
+  .mark{display:flex;align-items:baseline;gap:16px}
+  .mark{align-items:center;gap:22px}
+  .mark img{display:block;height:50px;width:auto}
+  .mark span{
+    font-size:19px;font-weight:500;color:var(--ink);letter-spacing:.16em;
+    padding-left:22px;border-left:1px solid var(--hair);
+  }
+  .kicker{
+    font-size:14px;font-weight:500;color:var(--faint);
+    letter-spacing:.17em;text-transform:uppercase;text-align:right;line-height:1.7;
+  }
+
+  /* ---- headline ---- */
+  .lede{padding-top:44px}
+  .eyebrow{
+    display:inline-block;font-size:15px;font-weight:700;letter-spacing:.2em;
+    color:var(--faint);text-transform:uppercase;margin-bottom:24px;
+  }
+  h1{
+    font-family:var(--serif);font-weight:700;
+    font-size:92px;line-height:1.08;letter-spacing:-.03em;
+    color:var(--ink);
+  }
+  h1 em{font-style:normal;color:var(--red);position:relative;white-space:nowrap}
+
+  .dek{
+    margin-top:28px;max-width:780px;
+    font-size:23px;line-height:1.6;color:var(--muted);font-weight:400;
+  }
+  .dek strong{color:var(--ink);font-weight:700}
+
+  /* ---- 67% band ---- */
+  .band{
+    margin-top:38px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);
+    display:flex;align-items:center;gap:40px;padding:22px 0 18px;
+  }
+  .big{
+    font-family:var(--serif);font-weight:700;font-size:126px;line-height:.78;
+    letter-spacing:-.05em;color:var(--ink);
+  }
+  .big i{font-style:normal;font-size:66px;letter-spacing:-.02em;color:var(--ink)}
+  .band p{font-size:21px;line-height:1.5;color:var(--muted);max-width:430px}
+  .band p b{color:var(--ink)}
+
+  /* ---- two points ---- */
+  .points{display:flex;gap:0;margin-top:36px}
+  .pt{flex:1;padding-right:44px}
+  .pt + .pt{padding-left:44px;border-left:1px solid var(--hair);padding-right:0}
+  .num{
+    font-family:var(--serif);font-weight:700;font-size:30px;color:var(--red);
+    letter-spacing:.02em;display:block;margin-bottom:12px;
+  }
+  .pt h3{
+    font-family:var(--serif);font-weight:700;font-size:34px;line-height:1.24;
+    letter-spacing:-.02em;margin-bottom:12px;
+  }
+  .pt p{font-size:19px;line-height:1.62;color:var(--muted)}
+
+  /* ---- facts ---- */
+  .facts{margin-top:auto;padding-top:30px}
+  .facts dl{display:grid;grid-template-columns:118px 1fr;row-gap:0}
+  .facts dt,.facts dd{
+    padding:12px 0;border-top:1px solid var(--hair);
+  }
+  .facts dt{
+    font-size:16px;font-weight:700;letter-spacing:.14em;color:var(--faint);
+  }
+  .facts dd{font-size:21px;font-weight:500;line-height:1.4}
+  .facts dd small{font-size:17px;font-weight:400;color:var(--muted);letter-spacing:0}
+
+  /* ---- cta ---- */
+  .cta{
+    margin-top:28px;background:var(--red);color:#fff;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:30px 72px 34px;margin-left:-72px;margin-right:-72px;
+  }
+  .cta .go{font-family:var(--serif);font-weight:700;font-size:44px;letter-spacing:-.01em}
+  .cta .go span{font-size:30px;margin-left:12px}
+  .cta .note{
+    text-align:right;font-size:17px;line-height:1.55;color:rgba(255,255,255,.88);
+    letter-spacing:.04em;
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="topbar"></div>
+
+  <div class="pad masthead">
+    <div class="mark"><img src="bni-logo.png" alt="BNI"><span>五倍成長工作坊</span></div>
+    <div class="kicker">Online Workshop<br>2026 . 10 . 02 &nbsp;Fri</div>
+  </div>
+
+  <div class="pad lede">
+    <span class="eyebrow">給想把事業放大五倍的 BNI 夥伴</span>
+    <h1>學會<em>邀約</em>，<br>你永遠不缺客戶</h1>
+    <p class="dek">走到哪裡，都可以<strong>從零開始</strong>。<br>一整天，先把邀約練成本能，<br>再把分會裡對的人，組成你自己的 Power Team。</p>
+  </div>
+
+  <div class="pad">
+    <div class="band">
+      <div class="big">67<i>%</i></div>
+      <p>BNI 夥伴的引薦，來自<b>自己的 Power Team</b>。<br>問題從來不是分會有沒有人，而是你有沒有把人組起來。</p>
+    </div>
+
+    <div class="points">
+      <div class="pt">
+        <span class="num">01</span>
+        <h3>邀約是一項<br>超能力</h3>
+        <p>會邀約的人，永遠不缺客戶。這是一整天最先交到你手上的能力。</p>
+      </div>
+      <div class="pt">
+        <span class="num">02</span>
+        <h3>組建你的<br>協力團隊</h3>
+        <p>對的人、對的事、對的結果。用 BNI 的機制，篩出真正能一起走的人。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="pad facts">
+    <dl>
+      <dt>時間</dt><dd>2026 年 10 月 2 日（五）09:00 – 17:00</dd>
+      <dt>形式</dt><dd>Zoom 線上會議 <small>／ 全程參與</small></dd>
+      <dt>講師</dt><dd>YP Lai <small>／ BNI 全球培訓師・曾任多國國家董事</small></dd>
+      <dt>翻譯</dt><dd>傅恩平 <small>／ 真鑽分會・全日翻譯團隊</small></dd>
+    </dl>
+  </div>
+
+  <div class="pad">
+    <div class="cta">
+      <div class="go">立即報名<span>→</span></div>
+      <div class="note">一天換一套帶得走的能力<br>上線，也是給翻譯團隊的支持</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
